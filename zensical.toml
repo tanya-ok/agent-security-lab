@@ -6,6 +6,7 @@ site_url = "https://tanya-ok.github.io/agent-security-lab/"
 repo_url = "https://github.com/tanya-ok/agent-security-lab"
 docs_dir = "docs"
 site_dir = "site"
+exclude_docs = "selective-ports.md"
 nav = [
   { "Overview" = "index.md" },
   { "Try the demos" = "manual-walkthrough.md" },
@@ -14,14 +15,10 @@ nav = [
   { "Service operations" = "service-operations.md" },
   { "Restart recovery" = "restart-recovery.md" },
   { "Validation" = "validation.md" },
-  { "Publication review" = "publication-plan.md" },
-  { "Portfolio PR review" = "portfolio-pr-review.md" },
-  { "Selective ports" = "selective-ports.md" },
   { "Development models" = "development-models.md" },
   { "Local model review" = "local-model-review.md" },
   { "Dependency review" = "dependency-review.md" },
   { "OWASP NHI mapping" = "owasp-nhi-mapping.md" },
-  { "Engineering notes" = "articles/goodbye-sms-and-passwords.md" },
   { "Passkeys and short-lived credentials" = "articles/passkeys-and-short-lived-credentials.md" },
 ]
 

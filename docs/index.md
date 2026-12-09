@@ -32,7 +32,7 @@ still exist locally; the claim is scoped to the human viewer and workload flows.
 [Owner acceptance](viewer-owner-acceptance.json) · [Restart recovery](restart-recovery.md) ·
 **Publication is held pending private review and owner approval.**
 
-[Publication review](publication-plan.md) · [Development models](development-models.md)
+[Development models](development-models.md)
 
 ## Local preview
 
