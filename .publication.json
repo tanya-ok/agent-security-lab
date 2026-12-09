@@ -20,11 +20,11 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "343894a064c29a852923fe9aaad5bdc4d9c152558ba118aa6948c6fcceb6e6a3"
+      "sha256": "6a161755007f37352fbb0e9e128e46db3a3b1a6a661f6e67cb40152d840a535e"
     },
     {
       "path": ".github/workflows/pages.yml",
-      "sha256": "852ea287f353a317a2e8c06cdd20db6d96b9bb953d06b1d655c0fca83b901cdc"
+      "sha256": "5de6256e697670804121e429cc8b53849dd6fc1257d0a1cb47d0577616ea7d52"
     },
     {
       "path": ".gitignore",
@@ -216,11 +216,11 @@
     },
     {
       "path": "package.json",
-      "sha256": "55a6b7d87b9b48f3d338d91e2f80a2af40b27bbc9df58a48fa84e3293657dbed"
+      "sha256": "6fd2c2e6da934eefe71a6bbdae751d21ba763e59cb56715c56457d5c0400801d"
     },
     {
       "path": "pnpm-lock.yaml",
-      "sha256": "581c899abbd23aede72302e4382517b5a7adf44ffdd346d07ea86d43533ccbf6"
+      "sha256": "004cbcb628cf4d8bdc865fbd0d0c5267ace8230b247e19b351581985e66df449"
     },
     {
       "path": "pnpm-workspace.yaml",
@@ -228,7 +228,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "5ed20bfdd67ae36dcbd82baf6e4498dcbf33ab830056b81bfb14cd257e7d5996"
+      "sha256": "a148cea21e5eff89cd1dcc914cd97504cab2faacf1ca5c35ad3e1cb2136b0d9b"
     },
     {
       "path": "src/agent_security_lab/__init__.py",
@@ -328,7 +328,7 @@
     },
     {
       "path": "uv.lock",
-      "sha256": "ec34fe0f3c4f54e22a27f9dd96669f3afdefb6a76a801764ffce0212e1646266"
+      "sha256": "dd80806c17c5c68fc9deffcf9ac4a4d354c22a201a75e48b112169ff50d19455"
     },
     {
       "path": "web/app.css",
