@@ -15,6 +15,10 @@
       "sha256": "8ff56cebf81b366db997b3597aba5c5ca03f2c82aca0c2e7dc04726e77e11e29"
     },
     {
+      "path": ".github/dependabot.yml",
+      "sha256": "0209466a631234ccadc794eff4d7af78d5342090296ced021ab67582960b947e"
+    },
+    {
       "path": ".github/workflows/ci.yml",
       "sha256": "343894a064c29a852923fe9aaad5bdc4d9c152558ba118aa6948c6fcceb6e6a3"
     },
@@ -28,7 +32,7 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "96f885d55813f4d5ab64fd5c7521e631384446a52d1acf8a61337e0628d011de"
+      "sha256": "942b043ea33986cb0bc21460690eddecd61753259160e05427bacca2b27d7b85"
     },
     {
       "path": "CLAUDE.md",
