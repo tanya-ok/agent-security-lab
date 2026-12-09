@@ -56,7 +56,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "72dcb6b47d907008882d63ff2f1069bace48fdb717f79aa1b3987c91cb806d29"
+      "sha256": "8b33a3b3b95edead1a056606b389e0983a1f5a8fa949545242497c228a0e502c"
     },
     {
       "path": "SECURITY.md",
@@ -95,14 +95,6 @@
       "sha256": "2b9fb72985965c5bf06cc6ffe06d08fc07f22c84fc784d472e3bfb174f2b8bfe"
     },
     {
-      "path": "docs/articles/goodbye-sms-and-passwords.html",
-      "sha256": "7cb270a57c2cbcdf72c52950b484b192fc11c50be240da48caadb2c4e24d5da5"
-    },
-    {
-      "path": "docs/articles/goodbye-sms-and-passwords.md",
-      "sha256": "0391a8fe3740c15863687899b82f87e73bff4615155d3494b2d020d9087a1280"
-    },
-    {
       "path": "docs/articles/passkeys-and-short-lived-credentials-checks.md",
       "sha256": "8cada3e6d2e0deee6b9e70f3ddb39879d0a08792a6c71299f238f6614e6e5515"
     },
@@ -132,7 +124,7 @@
     },
     {
       "path": "docs/index.md",
-      "sha256": "5419301c54572ebff287b61f8696d60e9d2f5918e703d6e46ce311d72e80fc6b"
+      "sha256": "0a7e64186ca7725700e4f47818ca7a8f7ba05f2cc75ed0626c1766491f49ac28"
     },
     {
       "path": "docs/latest-validation.json",
@@ -159,48 +151,8 @@
       "sha256": "bb2bdbc52052e05afd68a88e61431c646512c1e7cc17a4b98dc98c427673d3c5"
     },
     {
-      "path": "docs/portfolio-pr-review.md",
-      "sha256": "e62106bd9d22ed46b3e44947b2a2a5e5a6d61167f566027118e9a59ed5fd1e68"
-    },
-    {
-      "path": "docs/pr-drafts/agent-security-lab.md",
-      "sha256": "54e406db8146a299fcd1296cbeefb10bf43c5e20a315e03608b26e09814552a1"
-    },
-    {
-      "path": "docs/pr-drafts/ai-assurance.md",
-      "sha256": "bc60b34ee6827c98b50e8e22385945ba9e34cc23b0b029e05922e73bea593ed0"
-    },
-    {
-      "path": "docs/pr-drafts/ecs-contract.md",
-      "sha256": "66ad51cf85958fbfe063fc6b3b04e862c100559db21d924cc0c27c3b63ac72ff"
-    },
-    {
-      "path": "docs/pr-drafts/engineering-os.md",
-      "sha256": "9be28213d076c1d742d67ad7368cacaf9cd2bf400787dcc85d75d4e13d91b1c9"
-    },
-    {
-      "path": "docs/pr-drafts/hipaa-fhir-mcp.md",
-      "sha256": "82fabf6b7a2e459adc126c39cd8ae74e11e3c9e295a874633f0109d7f790715d"
-    },
-    {
-      "path": "docs/pr-drafts/it-grc.md",
-      "sha256": "a0c51703f3e5f4c6001df93a039dada8495b754d4e2b4ecfce0d3f81b3ebaf40"
-    },
-    {
-      "path": "docs/pr-drafts/mcp-spiffe-bridge.md",
-      "sha256": "a2293f68f152631f088d7cc728f777396e62ae7c8418067d4fd6ff8a4f93906a"
-    },
-    {
-      "path": "docs/pr-drafts/mcp-svid-auth.md",
-      "sha256": "967ddf748ae6eb1f084b195f4825f99452bc5fe83836c968c46201ce5cdc59e6"
-    },
-    {
       "path": "docs/pr-review-validation.json",
       "sha256": "97ed403c2fbf3cd3e9bc979a7183d8adf5d7e4045ff1891d4c6f92aa4289c8cd"
-    },
-    {
-      "path": "docs/publication-plan.md",
-      "sha256": "d61dcdd02f714bb9554cad813b443668b9342316b3fe7af67c5b03d60ab14a43"
     },
     {
       "path": "docs/reconnect-validation.json",
@@ -404,7 +356,7 @@
     },
     {
       "path": "zensical.toml",
-      "sha256": "8390b7fc0c7510363afb96d6df8f69398be9a60adb7854e199e5196ac7f88bd8"
+      "sha256": "db6ca9746420991e6654c2d50f1b62d7c37f41149e4de326850ac47aae894154"
     }
   ]
 }

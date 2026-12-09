@@ -92,8 +92,6 @@ The IT GRC bridge token lasts one day. None of these secrets is committed or pri
 [Manual walkthrough](docs/manual-walkthrough.md): where to click and what to expect.
 [Viewer recovery](docs/viewer-validation.json): namespace-scoped browsing checked.
 [Owner acceptance](docs/viewer-owner-acceptance.json): real passkey sign-in and Pods, Deployments and Services confirmed.
-[Publication review draft](docs/publication-plan.md): scope, validation limits and publication gates.
-[Article draft](docs/articles/goodbye-sms-and-passwords.md): passkeys and short-lived workload credentials.
 
 ```sh
 ./lab doctor
