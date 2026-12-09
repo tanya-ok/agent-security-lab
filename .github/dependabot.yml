@@ -1,0 +1,56 @@
+# Config docs: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+#
+# Goal: at most one routine PR per ecosystem per week. Each group bundles
+# major, minor and patch updates into a single PR.
+#
+# `uv` covers pyproject.toml and uv.lock. `npm` covers the root package.json
+# and reads pnpm-lock.yaml. The pnpm workspace has no member packages.
+version: 2
+updates:
+  - package-ecosystem: uv
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "07:00"
+      timezone: Europe/Warsaw
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: chore
+      include: scope
+    groups:
+      uv-all:
+        patterns: ["*"]
+        update-types: [major, minor, patch]
+
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "07:00"
+      timezone: Europe/Warsaw
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: chore
+      include: scope
+    groups:
+      npm-all:
+        patterns: ["*"]
+        update-types: [major, minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "07:00"
+      timezone: Europe/Warsaw
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: ci
+      include: scope
+    groups:
+      github-actions-all:
+        patterns: ["*"]
+        update-types: [major, minor, patch]

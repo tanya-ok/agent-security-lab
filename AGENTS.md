@@ -13,7 +13,21 @@
 - Do not install AI Assurance profiles. Evidence never grants execution authority.
 - Synthetic identity acceptance uses only the fixed isolated fixture. Never reset, renew or alter the owner identity to pass a demo. Preservation, freshness and cleanup failures must fail the run.
 - Test source tampering, ownership, process identity, failure reporting and dependency ordering.
-- Before local commits run unittest, Ruff and git diff --check. Never bypass hooks.
+- Before local commits run `make check` (unittest, Ruff, `node --check`, `node --test`) and `git diff --check`. Never bypass hooks.
 
 
 Use `bd --sandbox` for this local tracker. No automatic sync or push.
+
+## Model routing
+
+- Bulk mechanical work (reading many files, classification, summaries, first drafts) goes to a local model when one is available. Design decisions and the final review stay with the strongest available model and a human reviewer.
+- Optional local helpers, not required for contributors: `ask-local` (one local model call over files or stdin), `quorum` (several local models answer one design question, a chair summarizes), `pair` (an independent second reader for a brief). They are personal scripts of the maintainer and are not part of this repository. Without them, do the work directly.
+- Local model output is a draft: spot-check it against the source and never present it as verified.
+
+## Tooling and style
+
+- Python: uv (`uv sync --locked`), Ruff for lint and format, unittest. No mypy.
+- Node part (`web/`, `tests/*.mjs`): Node 26 (`engines` in `package.json`), pnpm pinned through `packageManager`. There is no linter or formatter for JavaScript; `make check` runs `node --check` and `node --test`. Do not add ESLint or Prettier.
+- Commits: `type(scope): Subject`. Type is one of `feat fix docs ci chore refactor test security perf` (`security`, never `sec`). Subject capitalized, no trailing period, about 50 to 72 characters.
+- Language: English only. No em dashes or en dashes in any text.
+- New shell examples use fish syntax.
