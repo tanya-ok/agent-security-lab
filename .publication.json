@@ -20,11 +20,11 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "132ed308d398b3973bf655912acf5576c441cb57f531a4a4e543f42fd8fa1cb9"
+      "sha256": "6a161755007f37352fbb0e9e128e46db3a3b1a6a661f6e67cb40152d840a535e"
     },
     {
       "path": ".github/workflows/pages.yml",
-      "sha256": "852ea287f353a317a2e8c06cdd20db6d96b9bb953d06b1d655c0fca83b901cdc"
+      "sha256": "5de6256e697670804121e429cc8b53849dd6fc1257d0a1cb47d0577616ea7d52"
     },
     {
       "path": ".gitignore",
