@@ -216,11 +216,11 @@
     },
     {
       "path": "package.json",
-      "sha256": "6fd2c2e6da934eefe71a6bbdae751d21ba763e59cb56715c56457d5c0400801d"
+      "sha256": "57b9abe0b5e235dd1d4b6ffbe7aeb0e490b85fcc7e30ae4c46e16ba8ddddf562"
     },
     {
       "path": "pnpm-lock.yaml",
-      "sha256": "004cbcb628cf4d8bdc865fbd0d0c5267ace8230b247e19b351581985e66df449"
+      "sha256": "54b92465c7effe51aa38fa39d0f2165cfebd6ffa34c982ae66aa182b785fe004"
     },
     {
       "path": "pnpm-workspace.yaml",
@@ -328,7 +328,7 @@
     },
     {
       "path": "uv.lock",
-      "sha256": "dd80806c17c5c68fc9deffcf9ac4a4d354c22a201a75e48b112169ff50d19455"
+      "sha256": "c8a641679295fb976e1f3d7afaac7a27aea9d6ef6163aff022c92b38b8fe8453"
     },
     {
       "path": "web/app.css",
