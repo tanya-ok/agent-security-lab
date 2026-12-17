@@ -2,11 +2,11 @@
   "schema": 1,
   "projects": {
     "mcp-svid-auth": {
-      "commit": "667c124e464a3c2bec1028319e0b11c81a801ff4",
+      "commit": "1a43e5304bff44a854a861019a5d525f7c0831a3",
       "local_source": "mcp-svid-auth"
     },
     "mcp-spiffe-bridge": {
-      "commit": "f808a3f2d63473fbe996172a47d1a0ad80c20477",
+      "commit": "1cbe893ed124a9f01825a6d3b42bcf659d2116c7",
       "local_source": "mcp-spiffe-bridge"
     },
     "hipaa-fhir-mcp": {
@@ -14,7 +14,7 @@
       "local_source": "hipaa-fhir-mcp"
     },
     "it-grc": {
-      "commit": "a51a703535bf13b385d4f131abd045643ed580db",
+      "commit": "082658f9b8a104b1a72df001dbf3c652117ffabd",
       "local_source": "it-grc"
     },
     "engineering-os": {
