@@ -225,7 +225,7 @@ class LauncherTests(unittest.TestCase):
             {
                 "passed": True,
                 "timestamp": stamp(),
-                "results": [{"scenario": n, "passed": True} for n in range(1, 19)],
+                "results": [{"scenario": n, "passed": True} for n in range(1, 23)],
             },
         )
         events = []
@@ -257,7 +257,7 @@ class LauncherTests(unittest.TestCase):
         grc = next(value for name, value in events if name == "grc-demo")
         self.assertEqual(grc["extra"], ("REPORT=" + str(report),))
         self.assertLess(
-            next(i for i, e in enumerate(events) if "18 real-stack" in e[0]),
+            next(i for i, e in enumerate(events) if "22 real-stack" in e[0]),
             next(i for i, e in enumerate(events) if e[0] == "grc-demo"),
         )
         self.assertEqual(self.lab.report["dashboard"], {"fixture": True, "nodes": 2})
@@ -369,7 +369,7 @@ class LauncherTests(unittest.TestCase):
         report = {
             "passed": True,
             "timestamp": stamp(),
-            "results": [{"scenario": n, "passed": True} for n in range(1, 19)],
+            "results": [{"scenario": n, "passed": True} for n in range(1, 23)],
         }
         self.assertIs(validate_security_report(report, started), report)
         for invalid in ("2020-01-01T00:00:00+00:00", "2099-01-01T00:00:00+00:00"):

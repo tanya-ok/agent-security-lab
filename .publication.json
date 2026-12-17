@@ -56,7 +56,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "8b33a3b3b95edead1a056606b389e0983a1f5a8fa949545242497c228a0e502c"
+      "sha256": "e35db50a19566c54c9906c95db5000817b3c7514e81354070f9b1457776d21ff"
     },
     {
       "path": "SECURITY.md",
@@ -64,7 +64,7 @@
     },
     {
       "path": "docs/architecture.md",
-      "sha256": "3664d3bd060dc26018fbf9d0bce8ca7fafb212468dc30b6aa4850b0b38739914"
+      "sha256": "92a64ccee50be1dee8de95976ffdc2daf74ec1c5aff04b437d6b6f565cfeeafd"
     },
     {
       "path": "docs/articles/assets/human-access.mmd",
@@ -212,7 +212,7 @@
     },
     {
       "path": "lab.lock.json",
-      "sha256": "e9adb6d85fdb10d40fdeccc4110fc248ee1330a567718fe8200c686c33bb3138"
+      "sha256": "dd2062c9b843ec498d5f8c80e4817901d557284e0a53e8edda39892f1324b6fe"
     },
     {
       "path": "package.json",
@@ -240,7 +240,7 @@
     },
     {
       "path": "src/agent_security_lab/cli.py",
-      "sha256": "b55bed9a364ac0d11bc21d277a84923f9bca6e7c752b14582d7eaa64a7d0cc91"
+      "sha256": "39fb9244fe973a45d32c9c6ebac21f4abf6b6e75f66893f2a950fbf2528baa53"
     },
     {
       "path": "src/agent_security_lab/credentials.py",
@@ -292,7 +292,7 @@
     },
     {
       "path": "tests/test_launcher.py",
-      "sha256": "d18f35040f4b66da61b002bf4328afeb0e5858d24892e987abc2fb1ce52566f8"
+      "sha256": "289c1d84e63bfaec4bcdfccf6d906e991090b5d139e3dea5176bd8c41b256f34"
     },
     {
       "path": "tests/test_publication.py",

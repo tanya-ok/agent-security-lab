@@ -137,8 +137,8 @@ def validate_security_report(raw, started_at):
     results = raw.get("results", [])
     if (
         raw.get("passed") is not True
-        or len(results) != 18
-        or {x.get("scenario") for x in results if isinstance(x, dict)} != set(range(1, 19))
+        or len(results) != 22
+        or {x.get("scenario") for x in results if isinstance(x, dict)} != set(range(1, 23))
         or not all(isinstance(x, dict) and x.get("passed") is True for x in results)
     ):
         raise LabError("Fresh security report is incomplete")
@@ -595,7 +595,7 @@ class Lab:
         # Roll out that stateless service without resetting the enrolled identity.
         Services(self).restart("fhir")
         self.run(
-            "SPIRE, OAuth and FHIR: 18 real-stack scenarios",
+            "SPIRE, OAuth and FHIR: 22 real-stack scenarios",
             ["uv", "run", "--locked", "python", "-m", "scripts.run_demo"],
             self.verify("mcp-svid-auth"),
         )
