@@ -356,10 +356,11 @@ class LauncherTests(unittest.TestCase):
         with (
             patch("agent_security_lab.acceptance.owner_snapshot", return_value={"fixture": 1}),
             patch.object(self.lab, "verify", side_effect=self.lab.repo),
-            patch.object(self.lab, "run"),
+            patch.object(self.lab, "run") as run,
         ):
             self.lab.identity_demos()
         self.assertTrue(self.lab.report["owner_identity_preserved"])
+        self.assertEqual(run.call_args.args[1][-1], str(self.lab.workspace))
         self.assertEqual(self.lab.report["identity_checks"], 11)
         self.assertEqual(self.lab.report["google_setup_checks"], 4)
         self.assertEqual(self.lab.report["synthetic_identity_profile"], "isolated")

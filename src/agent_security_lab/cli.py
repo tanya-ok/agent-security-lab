@@ -659,6 +659,7 @@ class Lab:
                     "--locked",
                     "python",
                     str(self.root / "tools/identity_acceptance.py"),
+                    str(self.workspace),
                 ],
                 self.verify("mcp-svid-auth"),
             )

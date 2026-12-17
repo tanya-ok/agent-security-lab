@@ -240,7 +240,7 @@
     },
     {
       "path": "src/agent_security_lab/cli.py",
-      "sha256": "39fb9244fe973a45d32c9c6ebac21f4abf6b6e75f66893f2a950fbf2528baa53"
+      "sha256": "9de454f862fe9447d65da346deb2f8a74c7c8ce1f1981f4b3f35d76929087163"
     },
     {
       "path": "src/agent_security_lab/credentials.py",
@@ -292,7 +292,7 @@
     },
     {
       "path": "tests/test_launcher.py",
-      "sha256": "289c1d84e63bfaec4bcdfccf6d906e991090b5d139e3dea5176bd8c41b256f34"
+      "sha256": "2909bfe9d38c952a4962d4dafc394de053ebd0a7a27a86454c279e5a8107d3d8"
     },
     {
       "path": "tests/test_publication.py",
@@ -312,7 +312,7 @@
     },
     {
       "path": "tools/identity_acceptance.py",
-      "sha256": "cc42d00bfa670f5eb2d1dd6cf31e9412645b39ff42430e65827b88c458c637fd"
+      "sha256": "8809c8fa43fc8da3535a30e2c44b0b50d67864e7340a8ab2ca9aa3630efbd495"
     },
     {
       "path": "tools/identity_ui.py",
