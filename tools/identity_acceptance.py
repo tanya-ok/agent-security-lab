@@ -118,7 +118,7 @@ def main():
         sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
         from agent_security_lab.cli import Lab, write
 
-        lab = Lab()
+        lab = Lab(workspace=Path(sys.argv[1]))
         if os.environ.get("LIMA_HOME") != str(lab.owned()):
             raise FixtureError("Owned runtime required")
         if Path.cwd().resolve() != lab.verify("mcp-svid-auth").resolve():

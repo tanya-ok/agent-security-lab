@@ -2,27 +2,27 @@
   "schema": 1,
   "projects": {
     "mcp-svid-auth": {
-      "commit": "6841bda6decae5bce20f015d76c7d320d5c40f61",
+      "commit": "1a43e5304bff44a854a861019a5d525f7c0831a3",
       "local_source": "mcp-svid-auth"
     },
     "mcp-spiffe-bridge": {
-      "commit": "3a77e55f77e2a6fbce8764fa195a4dfdd301dfd2",
+      "commit": "1cbe893ed124a9f01825a6d3b42bcf659d2116c7",
       "local_source": "mcp-spiffe-bridge"
     },
     "hipaa-fhir-mcp": {
-      "commit": "e9531814935e810acdb038f067c743d98690f90e",
+      "commit": "e4eae63d2e9a9e69c60984370add7bc5d4149197",
       "local_source": "hipaa-fhir-mcp"
     },
     "it-grc": {
-      "commit": "1f7c4abfedaad3cc6b1dac41f6bc926bb35a526c",
+      "commit": "082658f9b8a104b1a72df001dbf3c652117ffabd",
       "local_source": "it-grc"
     },
     "engineering-os": {
-      "commit": "f93315872f0bf08c1a6150144a33e360039a0515",
+      "commit": "57591883ee4dc586824439b141787c9ebdd4de62",
       "local_source": "engineering-os"
     },
     "ai-assurance": {
-      "commit": "f08fccda24a73f142f4f5a97b15bb1582460954f",
+      "commit": "163aa2ed24ef037d9056beab48402b8207999c8f",
       "local_source": "ai-assurance"
     }
   }

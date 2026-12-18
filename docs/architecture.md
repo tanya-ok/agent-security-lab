@@ -7,7 +7,7 @@ flowchart LR
   Runner --> S[Owned security VM]
   Runner --> G[Owned GRC VM]
   Runner --> H[Host tools with synthetic fixtures]
-  S --> Fresh[Fresh 18-scenario report]
+  S --> Fresh[Fresh 22-scenario report]
   Fresh --> G
   Runner --> Report[Timestamped command outcomes]
   Report --> Hub[Loopback control panel]

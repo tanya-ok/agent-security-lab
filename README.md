@@ -144,7 +144,7 @@ flowchart TD
 
 | Demo | What runs |
 |---|---|
-| Shared security lab | 18 real SPIRE/OAuth/FHIR allow, deny, expiry and rotation scenarios |
+| Shared security lab | 22 real SPIRE/OAuth/FHIR allow, deny, expiry, rotation and admission scenarios |
 | Human identity | Isolated synthetic WebAuthn/OIDC and closed Google-provider setup; owner profile preserved, no Google contact |
 | Bridge package | Independent consumer, real TLS, synthetic certificates and credential-loss recovery |
 | FHIR package | Independent installed stdio server, verified local HTTPS, minimization and audit checks |
