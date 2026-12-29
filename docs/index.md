@@ -29,8 +29,7 @@ The passkey itself is a durable cryptographic credential. Provisioning credentia
 still exist locally; the claim is scoped to the human viewer and workload flows.
 
 [Try the demos](manual-walkthrough.md) · [Architecture](architecture.md) ·
-[Owner acceptance](viewer-owner-acceptance.json) · [Restart recovery](restart-recovery.md) ·
-**Publication is held pending private review and owner approval.**
+[Owner acceptance](viewer-owner-acceptance.json) · [Restart recovery](restart-recovery.md)
 
 [Development models](development-models.md)
 
@@ -41,5 +40,5 @@ uv sync --locked --group docs
 uv run --locked --group docs zensical serve
 ```
 
-GitHub Pages is a planned destination. This preparation has not published a site.
+The site is published at [GitHub Pages](https://tanya-ok.github.io/agent-security-lab/).
 No production readiness or certification is claimed.

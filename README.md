@@ -13,10 +13,9 @@ Containment is not detection: the lab does not detect or strip prompt injection,
 One local panel for six security projects: start demos, browse Kubernetes, inspect
 health and versions, and follow the evidence. Apache-2.0.
 
-[![Documentation: GitHub Pages planned](https://img.shields.io/badge/Documentation-GitHub%20Pages%20%28planned%29-285e93?style=for-the-badge)](https://tanya-ok.github.io/agent-security-lab/)
+[![Documentation: GitHub Pages](https://img.shields.io/badge/Documentation-GitHub%20Pages-285e93?style=for-the-badge)](https://tanya-ok.github.io/agent-security-lab/)
 
-The Pages link is the planned URL; the site has not been published.
-[Read the local documentation](docs/index.md) or preview it with
+[Read the documentation in this repository](docs/index.md) or preview the site with
 `uv run --locked --group docs zensical serve`.
 
 ## What we use
