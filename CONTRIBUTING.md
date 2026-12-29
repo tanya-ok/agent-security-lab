@@ -38,8 +38,8 @@ runtime changes. See [security reporting](SECURITY.md) for private reports.
 ## Documentation
 
 `make docs-check` builds the Zensical site strictly from `docs/`. Preview with
-`uv run --locked --group docs zensical serve`. GitHub Pages is the planned
-destination; CI builds the site but does not deploy it. Publication needs explicit
+`uv run --locked --group docs zensical serve`. The Pages workflow builds the
+site and deploys it from `main` when `PAGES_ENABLED=true`. Publication needs explicit
 maintainer approval.
 
 Restart recovery must reject foreign ownership, partial registrations and policy
